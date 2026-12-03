@@ -1,0 +1,14 @@
+# Cinematic interaction contract
+M01: Persistent scene, single camera director (React Three Fiber/Three.js and GSAP or compatible equivalents), render clock independent of React state. State machine overview/hover/approach/focused/redirect/return. Cancel from current pose and velocity, do not queue stale selections. Preserve lighting, shadows, optics and environmental phase.
+M02: Bookshelf storyboard (initial tunable timings):
+- 0: overview, ongoing lighting, subtle hover response.
+- 0–50 ms: localized visible selection feedback, no teleport.
+- 0.05–0.25 s: selection cue propagates; gentle camera acceleration.
+- 0.25–1.5 s: curved collision-aware arc with simultaneous translation and rotation, continuous target tracking, quaternion orientation, smooth velocity, no roll or clipping. Lights and material quality uninterrupted.
+- 1.5–1.85 s: settle face-on (within 5 degrees of front normal), frame entire object with margins. Same scene, no substitute image.
+- 1.35–2.25 s: small contextual surface manifests from spatial anchor through actual licensed React Bits Pro effect; organic shape formation, optical depth, coordinated staggered content emergence. Not fade/slide/scale alone. Controls interactive once stable; cancellation always available.
+- Focused: minimal power/brightness/effect/speed; immediate visible feedback, no unrelated effect restart.
+- Return: surface cohesively dissolves/retracts, camera curves to prior overview, 1.5–2.4 s target. Restore keyboard focus.
+- Midflight selection redirects from instantaneous pose; no snap, freeze, stale controls or reset. Drag/orbit interrupts gracefully. Door and strip follow same grammar with object-specific framing. Reduced motion uses safe short transition and static equivalents.
+M03: Maintain versioned React Bits Pro manifest for room entrance, hover, selection pulse, contextual surface formation, staggered controls, dissolution, experience transition, navigation, reactive slider/pointer, ambient motion and confirmation. Record actual catalog name/version, license provenance, private source path, parameters, timing/easing, layers, cancellation, reduced-motion behavior, budget and recording. Catalog names unverified: inspect licensed local catalog, never invent names or claim unavailable components. Actual Pro effect mandatory for primary manifestation/dissolution; generic CSS substitute fails. Camera/lighting use appropriate engines. If access blocked report BLOCKED and continue unblocked work; never publish keys or restricted source/bundles contrary to license.
+M04: Ambient, triggered and reactive layers coexist continuously. No ambient suspension on hover/scroll/transition. Profile material optics and lighting during motion. Optimize batching, shaders, allocation, DPR and render scheduling before reducing fidelity; explicit reduced-motion/low-power mode only, not silent degradation.
